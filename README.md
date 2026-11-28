@@ -1,10 +1,5 @@
 <div align="center">
-  📸 Project Screenshots
-Home Page Property Listing Page
-1. Home Page (home.png) 2. Property Listing Page (properties.png)
-Admin Dashboard 
-3. Admin Dashboard (dashboard.png)
-  
+
   ![GitHub repo size](https://img.shields.io/github/repo-size/codewithsadee/homeverse)
   ![GitHub stars](https://img.shields.io/github/stars/codewithsadee/homeverse?style=social)
   ![GitHub forks](https://img.shields.io/github/forks/codewithsadee/homeverse?style=social)
